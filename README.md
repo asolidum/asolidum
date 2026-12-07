@@ -1,19 +1,18 @@
 # 🏄 Hello World
 <img src="https://lh3.googleusercontent.com/OL2Lp9O2a5pjOdMjdq3kv3_l3W7xLVZfTBYJ1JGKXKSRlZEDJxKJxZOUmzoc95ilRh4YvtzZ604o03jLkVGa_c4eVHNfzL9jMxmZBHCL0uKaN4CbzTXlLMbP1kRFPlAHd6Mm2htW0A=w2400" align="right" width="50%" />
 
->### _I'm Alan, a software/data engineer and lifelong learner. I enjoy analyzing data and optimizing systems._
-<br>
+>### _I'm Alan, a software engineer who loves edge computing, robotics perception, optimizing systems, and taking ideas from prototype to production._
 <br>
 
 Some of my notable accomplishments are:
 
-* Built mobile SDK integrated into 100+ apps
-* Created an API with an install base that grew to over 50+ million iOS/Android devices
-* Programmed the computer imaging and robotic subsystems for a microscope platform
-* Developed data products that generated an average monthly recurring revenue of $53,000
-* Designed and deployed a nationwide over-the-air ad verification system for the top 100 US markets
+* Engineered high-performance RESTful APIs and optimized ML pipelines, reducing prediction latency by 50%
+* Integrated OpenCV computer vision and image preprocessing algorithms for volumetric estimation across discrete containers with varying lighting conditions
+* Architected SDKs and RESTful backend powering 100+ applications across 50M+ devices, processing 75M+ daily telemetry points
+* Programmed custom C functions for image thresholding, centers of mass, and collision avoidance for autonomous robots
+* Designed and deployed real-time Linux control layers for an audio watermarking system for over-the-air ad verification in the top 100 US markets
 
-My other interests include surfing, photography and 3D printing.  Recently, I've been playing around with `OpenSCAD` and `Stable Diffusion`.
+🧲🔬🖥️🕺📷🏄🖨️🪚
 
 <br>
 
