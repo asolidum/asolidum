@@ -23,7 +23,7 @@ Some of my notable accomplishments are:
 
 * [Storage Case Base Template A SCAD storage solution featured on Hackaday](https://alansolidum.com/posts/storage-case-base-template/) - I wanted to organize my drawer space and reuse my excess Harbor Freight/Stanley storage bins, so I created this SCAD model
 
-* [Daily Fla.sh &lpar;inspired by 1 Second Everyday&rpar; scripted with Bash and FFmpeg](https://alansolidum.com/posts/daily-flash/) - Daily Fla.sh is a video montage command-line bash tool inspired by the 1 Second Everyday app. It&amp;rsquo;s powered with FFmpeg
+* [Daily Fla.sh &lpar;inspired by 1 Second Everyday&rpar; scripted with Bash and FFmpeg](https://alansolidum.com/posts/daily-flash/) - Daily Fla.sh is a video montage command-line bash tool inspired by the 1 Second Everyday app. It's powered with FFmpeg
 
 * [Validating Media Uploads with the Google Photos Java API client](https://alansolidum.com/posts/validating-media-uploads/) - Verito GP &lpar;Google Photos&rpar; is a validation tool to ensure that all the files in a specific folder successfully upload to your GP account
 
