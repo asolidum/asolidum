@@ -6,13 +6,13 @@
 
 Some of my notable accomplishments are:
 
-* Engineered high-performance RESTful APIs and optimized ML pipelines, reducing prediction latency by 50%
-* Integrated OpenCV computer vision and image preprocessing algorithms for volumetric estimation across discrete containers with varying lighting conditions
-* Architected SDKs and RESTful backend powering 100+ applications across 50M+ devices, processing 75M+ daily telemetry points
-* Programmed custom C functions for image thresholding, centers of mass, and collision avoidance for autonomous robots
-* Designed and deployed real-time Linux control layers for an audio watermarking system for over-the-air ad verification in the top 100 US markets
+• Engineered high-performance RESTful APIs and optimized ML pipelines, reducing prediction latency by 50%
+• Developed real-time OpenCV image-processing pipelines for volumetric estimation and feature detection
+• Architected SDKs and scalable backend powering 100+ applications across 50M+ devices/75M+ daily telemetry points
+• Programmed microcontroller firmware (Arduino, C/C++) to digitize multi-modal sensor feeds (I2C, IR detectors, flow sensors) and control fluidics and physical actuators
+• Designed and deployed real-time Linux control layers for an audio watermarking system for ad verification in the top 100 US markets
 
-🧲🔬🖥️🕺📷🏄🖨️🪚
+🧱🧲🔬🖥️🕺📷🏄🖨️🪚
 
 <br>
 
